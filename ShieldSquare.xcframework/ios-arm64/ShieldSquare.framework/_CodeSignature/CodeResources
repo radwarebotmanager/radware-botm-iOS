@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/ShieldSquare-Swift.h</key>
 		<data>
-		FnbaJdhlhzCgOuKrC1Goz+yggoA=
+		+pd7XyENT2xD0sjmnVdb89FUIQA=
 		</data>
 		<key>Headers/ShieldSquare.h</key>
 		<data>
@@ -14,31 +14,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		m29mVNp9VMmP7QDxxH4xxKAnbfs=
+		WoF/Hm7XBje5Z7FnvPMJMDVUhy4=
 		</data>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		gipKIUKwNH6A76jGtYlDSpD0JFo=
+		+EgWu+MtFcPtjH7QxhZ9m+aAw1E=
 		</data>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		JiqsT7/OWt1vxFpPEu2xp8vDJ6k=
+		C00WIZzoGCwcMcLWh//dtIRUURM=
 		</data>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		bArkRblTC1W5m+UJnZ5KUOVYla4=
+		NnonoPW7dPSao7j3x0D34UXWOOo=
 		</data>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		JiqsT7/OWt1vxFpPEu2xp8vDJ6k=
+		C00WIZzoGCwcMcLWh//dtIRUURM=
 		</data>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		x8oKCxOUKbiSlxDSG8PAobMnMHI=
+		cszMj/FvSBbxwPQ89Rqg7euqLlQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		jetEZIw+sK7YJKY8q9Ru/T6ynvM=
+		IZeMoDyvC/iLL/vsqcCU32QjB8I=
 		</data>
 		<key>SSCaptchaContainerViewController.nib</key>
 		<data>
@@ -56,10 +56,6 @@
 		<data>
 		cbJHQ2/sS/RZvnk29xes74/7/pc=
 		</data>
-		<key>recaptcha.html</key>
-		<data>
-		OQFfzqMVV4sKhw+Daa9XsUuZPyE=
-		</data>
 		<key>sscustomization_default.json</key>
 		<data>
 		GD8B2jRfGFvGeebQ9E64poI9Oyg=
@@ -71,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p26l/Ub7ySgbXPMx/vWh5UjeF/lOSf+qKXSolF9LWgE=
+			M/5GCKXKYGQIjQx1U176SvFHzer+TVRn0N1H9Q5BGhE=
 			</data>
 		</dict>
 		<key>Headers/ShieldSquare.h</key>
@@ -85,42 +81,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y0vx3xJ8LtYjst/Yi7svMPwrgZtsKRTkQxKrjMVuWzY=
+			Gckk2SLIzTj7hTYDxJnjlLBfySHgW5R3J6/QEHouN3g=
 			</data>
 		</dict>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q6kDrQTKsZ1a+cwZumaUgXPQWF2D0Pimuw6PlhqAPZI=
+			Dcn56qIT3dHyVvVuPfG7j/LUNh1HK5bxPDgJYwYBu/M=
 			</data>
 		</dict>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uIpL9EFkrt9/J7PYEjzeCxfkVAeMHYb0Laj40sWikJU=
+			i1WKI42JxaR2NrSBTrVWORHgwbjtUGBor9RRprJmFUY=
 			</data>
 		</dict>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q6kDrQTKsZ1a+cwZumaUgXPQWF2D0Pimuw6PlhqAPZI=
+			Dcn56qIT3dHyVvVuPfG7j/LUNh1HK5bxPDgJYwYBu/M=
 			</data>
 		</dict>
 		<key>Modules/ShieldSquare.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TnjmWYy3fnHfinTlLLaIqPLGHRyJorwP/jDxx6Zqncw=
+			fC7nUAgcyxoA1xyuIlvPc4Q1K9Mek7cl1UOsCbtLOd8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			84G86hq3JQ+BmAtGj/ONBE4Ch2ei5MWVyZPh1O/W+JA=
+			F7qaT6y+kT4fCu/h+CXjIjH+WLlNS4F6KiAM3EJAOBA=
 			</data>
 		</dict>
 		<key>SSCaptchaContainerViewController.nib</key>
@@ -149,13 +145,6 @@
 			<key>hash2</key>
 			<data>
 			L/MG/RoUAFxYG9lA8XdHTpONfLG8ADuc7x2wWjj871w=
-			</data>
-		</dict>
-		<key>recaptcha.html</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			jJJWFxDoXV7Zl2ifnbGAYj4nXIIvpxuTo95FBZcDWZ8=
 			</data>
 		</dict>
 		<key>sscustomization_default.json</key>

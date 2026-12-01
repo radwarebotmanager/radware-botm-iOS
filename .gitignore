@@ -53,6 +53,10 @@ Package.resolved
 *.framework
 *.xcframework
 
+# The released SDK itself must be tracked in full, including its _CodeSignature (signed release).
+!/ShieldSquare.xcframework
+!/ShieldSquare.xcframework/**/ShieldSquare.framework
+
 # =========================
 # Generated documentation
 # =========================
